@@ -8,6 +8,7 @@ Created by **Arun Nagarathanam** (Aruntastic), educator to **200,000+ learners w
 - **All Courses:** [udemy.com/user/arun-nagarathanam](https://www.udemy.com/user/arun-nagarathanam/)
 - **LinkedIn:** [linkedin.com/in/arun-nagarathanam](https://www.linkedin.com/in/arun-nagarathanam/)
 - **YouTube:** [@aruntastic](https://www.youtube.com/@aruntastic)
+- **X (Twitter):** [@inspirearun](https://x.com/inspirearun)
 
 ---
 
